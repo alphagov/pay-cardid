@@ -11,7 +11,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <hamcrest.version>3.0</hamcrest.version>
         <jmh.version>1.37</jmh.version>
-        <pay-java-commons.version>1.0.20261124121914</pay-java-commons.version>
+        <pay-java-commons.version>1.0.20261201091830</pay-java-commons.version>
         <prometheus.version>0.16.0</prometheus.version>
         <surefire.version>3.6.1</surefire.version>
         <pact.version>4.7.7</pact.version>
